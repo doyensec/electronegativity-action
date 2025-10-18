@@ -17,12 +17,12 @@ jobs:
       
       - uses: actions/setup-node@v2
         with:
-          node-version: '12'
+          node-version: '24'
 
       - uses: doyensec/electronegativity-action@v2
 
       - name: Upload sarif
-        uses: github/codeql-action/upload-sarif@v1
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: ../electronegativity_results
 ```
@@ -37,7 +37,7 @@ Add the following lines in your workflow before the action:
 ```yaml
 - uses: actions/setup-node@v2
   with:
-    node-version: '12' # or the node version you need
+    node-version: '24' # or the node version you need
 ```
 
 See [https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally) for other possible solutions.
